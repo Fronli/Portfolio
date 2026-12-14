@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+/src/public/
+taste_design_system_guide.md
+example_porto.pdf

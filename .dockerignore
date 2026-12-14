@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.env
+.env.*
+*.local
+.DS_Store
+README.md
+taste_design_system_guide.md
+example_porto.pdf

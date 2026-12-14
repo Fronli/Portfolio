@@ -1,0 +1,58 @@
+{
+  "full_name": "Fronli Samuel Asian Imanuel",
+  "short_name": "Fronli",
+  "avatar": "/src/public/Fronli_HMIF.jpg",
+  "role": "Backend, Infrastructure & DevOps Engineer",
+  "headline": "Building reliable backend systems, self-hosted infrastructure, and exploring offensive cybersecurity.",
+  "about": "I am a backend and infrastructure-focused developer specializing in TypeScript, PostgreSQL, Linux administration, and containerized deployments. Outside of building modular REST APIs and managing a self-hosted Proxmox VE homelab, I actively sharpen my offensive security skills through Capture The Flag (CTF) challenges and web exploitation labs.",
+  "location": "Tangerang, Indonesia",
+  "availability": "Open to Backend, DevOps, and Infrastructure Internship Opportunities",
+
+  "project_1": "Proxmox Homelab",
+  "project_1_category": "INFRASTRUCTURE & VIRTUALIZATION",
+  "project_1_banner": "/src/public/homelab.png",
+  "project_1_explaination": "A self-hosted virtualization environment built on Proxmox VE to orchestrate isolated LXC containers, Docker services, and a headless Kali Linux security lab. External ingress and private network access are secured using Nginx Proxy Manager, Cloudflare Tunnel, and Cloudflare Zero Trust.",
+  "project_1_stack": ["PROXMOX VE", "LINUX", "DOCKER", "NGINX", "CLOUDFLARE"],
+
+  "project_2": "Ticketa",
+  "project_2_category": "FULL-STACK PROJECT",
+  "project_2_banner": "/src/public/ticketa.png",
+  "project_2_explaination": "An event ticketing platform and marketplace featuring Google OAuth authentication, automated QR code generation, and server-side ticket validation that manages active, used, and expired entries.",
+  "project_2_stack": ["TYPESCRIPT", "EXPRESS.JS", "POSTGRESQL", "PRISMA", "DOCKER"],
+
+  "project_3": "Simple Heap Allocator",
+  "project_3_category": "SYSTEMS PROGRAMMING",
+  "project_3_banner": "/src/public/malloc.webp",
+  "project_3_explaination": "A custom user-space dynamic memory allocator written in C that reimplements malloc and free via the Linux sbrk syscall, featuring linked-list block metadata, memory alignment, and block splitting.",
+  "project_3_stack": ["C", "LINUX", "GDB", "MEMORY MANAGEMENT"],
+
+  "tech_stack": {
+    "backend_and_languages": [
+      "TypeScript",
+      "Bun",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "C / C++",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Prisma",
+      "Redis"
+    ],
+    "infrastructure_and_devops": [
+      "Linux (Debian / Ubuntu / Kali)",
+      "Proxmox VE",
+      "Docker",
+      "Nginx",
+      "Cloudflare Tunnel & Zero Trust",
+      "Git & GitHub Actions"
+    ],
+    "cybersecurity_and_networking": [
+      "Web Exploitation (HTB / PortSwigger)",
+      "Burp Suite",
+      "Wireshark & tcpdump",
+      "Wazuh SIEM",
+      "TCP/IP & Subnetting"
+    ]
+  }
+}
